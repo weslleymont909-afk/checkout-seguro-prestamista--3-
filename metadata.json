@@ -1,0 +1,5 @@
+{
+  "name": "Checkout Seguro Prestamista",
+  "description": "Página de checkout segura para seguro prestamista com PIX.",
+  "requestFramePermissions": []
+}
